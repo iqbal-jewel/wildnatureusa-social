@@ -8183,6 +8183,13 @@
       "remote_id": "18080931839730023",
       "status": "posted",
       "at": "2026-11-29T00:25:40+00:00"
+    },
+    "FB-TXT-0886": {
+      "platform": "Facebook",
+      "remote_id": "122132423667282988",
+      "status": "scheduled",
+      "at": "2026-11-29T08:33:37+00:00",
+      "publish_at": "2026-12-05T20:00:00-05:00"
     }
   },
   "comments": {
@@ -10661,7 +10668,8 @@
       "due_at": "2026-11-29T01:00:00+00:00",
       "message": "🎉 Answer: the Eastern Newt! It produces mild toxins in its skin that deter most predators.",
       "platform": "Instagram",
-      "status": "pending"
+      "status": "posted",
+      "remote_id": "18153021631560030"
     }
   }
 }
