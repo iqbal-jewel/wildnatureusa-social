@@ -8150,6 +8150,39 @@
       "remote_id": "18128852480472548",
       "status": "posted",
       "at": "2026-11-28T18:47:26+00:00"
+    },
+    "FB-TXT-0885": {
+      "platform": "Facebook",
+      "remote_id": "122132387433282988",
+      "status": "scheduled",
+      "at": "2026-11-29T00:24:04+00:00",
+      "publish_at": "2026-12-05T16:00:00-05:00"
+    },
+    "FB-IMG-0887": {
+      "platform": "Facebook",
+      "remote_id": "122132387481282988",
+      "status": "scheduled",
+      "at": "2026-11-29T00:24:06+00:00",
+      "publish_at": "2026-12-05T18:00:00-05:00"
+    },
+    "FB-RL-0127": {
+      "platform": "Facebook",
+      "remote_id": "1180643198238229",
+      "status": "scheduled",
+      "at": "2026-11-29T00:25:13+00:00",
+      "publish_at": "2026-12-05T19:00:00-05:00"
+    },
+    "IG-FCT-0240": {
+      "platform": "Instagram",
+      "remote_id": "18041629718845234",
+      "status": "posted",
+      "at": "2026-11-29T00:25:27+00:00"
+    },
+    "IG-IMG-0840": {
+      "platform": "Instagram",
+      "remote_id": "18080931839730023",
+      "status": "posted",
+      "at": "2026-11-29T00:25:40+00:00"
     }
   },
   "comments": {
@@ -10502,7 +10535,8 @@
       "due_at": "2026-11-29T00:00:00+00:00",
       "message": "🎉 Answer: the Gorilla! It shares roughly 98 percent of its DNA with humans.",
       "platform": "Facebook",
-      "status": "pending"
+      "status": "posted",
+      "remote_id": "122131727733282988_2400455344113814"
     },
     "IG-IMG-0791": {
       "due_at": "2026-11-22T01:00:00+00:00",
@@ -10616,6 +10650,18 @@
       "platform": "Instagram",
       "status": "posted",
       "remote_id": "18100158659130642"
+    },
+    "FB-IMG-0887": {
+      "due_at": "2026-12-06T00:00:00+00:00",
+      "message": "🎉 Answer: the Firefly! It flashes in specific patterns that act like a species-specific code to find mates.",
+      "platform": "Facebook",
+      "status": "pending"
+    },
+    "IG-IMG-0840": {
+      "due_at": "2026-11-29T01:00:00+00:00",
+      "message": "🎉 Answer: the Eastern Newt! It produces mild toxins in its skin that deter most predators.",
+      "platform": "Instagram",
+      "status": "pending"
     }
   }
 }
