@@ -8328,6 +8328,80 @@
       "reason": "slot missed by 637 min (tolerance 360)",
       "publish_at": "2026-11-30T19:00:00-05:00",
       "at": "2026-12-01T10:37:43+00:00"
+    },
+    "FB-TXT-0904": {
+      "platform": "Facebook",
+      "remote_id": "122132691585282988",
+      "status": "scheduled",
+      "at": "2026-12-02T08:43:28+00:00",
+      "publish_at": "2026-12-08T08:00:00-05:00"
+    },
+    "FB-TXT-0905": {
+      "platform": "Facebook",
+      "remote_id": "122132691681282988",
+      "status": "scheduled",
+      "at": "2026-12-02T08:43:30+00:00",
+      "publish_at": "2026-12-08T12:00:00-05:00"
+    },
+    "FB-TXT-0906": {
+      "platform": "Facebook",
+      "remote_id": "122132691729282988",
+      "status": "scheduled",
+      "at": "2026-12-02T08:43:32+00:00",
+      "publish_at": "2026-12-08T16:00:00-05:00"
+    },
+    "FB-IMG-0908": {
+      "platform": "Facebook",
+      "remote_id": "122132691813282988",
+      "status": "scheduled",
+      "at": "2026-12-02T08:43:33+00:00",
+      "publish_at": "2026-12-08T18:00:00-05:00"
+    },
+    "FB-RL-0130": {
+      "platform": "Facebook",
+      "remote_id": "1025784886535631",
+      "status": "scheduled",
+      "at": "2026-12-02T08:44:37+00:00",
+      "publish_at": "2026-12-08T19:00:00-05:00"
+    },
+    "FB-TXT-0907": {
+      "platform": "Facebook",
+      "remote_id": "122132692365282988",
+      "status": "scheduled",
+      "at": "2026-12-02T08:44:39+00:00",
+      "publish_at": "2026-12-08T20:00:00-05:00"
+    },
+    "IG-FCT-0245": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 1184 min (tolerance 360)",
+      "publish_at": "2026-12-01T08:00:00-05:00",
+      "at": "2026-12-02T08:44:39+00:00"
+    },
+    "IG-IMG-0860": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 1004 min (tolerance 360)",
+      "publish_at": "2026-12-01T11:00:00-05:00",
+      "at": "2026-12-02T08:44:39+00:00"
+    },
+    "IG-FCT-0246": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 764 min (tolerance 360)",
+      "publish_at": "2026-12-01T15:00:00-05:00",
+      "at": "2026-12-02T08:44:39+00:00"
+    },
+    "IG-IMG-0861": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 524 min (tolerance 360)",
+      "publish_at": "2026-12-01T19:00:00-05:00",
+      "at": "2026-12-02T08:44:39+00:00"
     }
   },
   "comments": {
@@ -10743,7 +10817,8 @@
       "due_at": "2026-12-02T00:00:00+00:00",
       "message": "🎉 Answer: the Electric Eel! It can generate electric shocks up to 600 volts.",
       "platform": "Facebook",
-      "status": "pending"
+      "status": "posted",
+      "remote_id": "122132029989282988_4611148082492963"
     },
     "IG-IMG-0812": {
       "due_at": "2026-11-25T01:00:00+00:00",
@@ -10834,6 +10909,12 @@
     "FB-IMG-0901": {
       "due_at": "2026-12-08T00:00:00+00:00",
       "message": "🎉 Answer: the Beluga Sturgeon! It takes decades to reach reproductive maturity.",
+      "platform": "Facebook",
+      "status": "pending"
+    },
+    "FB-IMG-0908": {
+      "due_at": "2026-12-09T00:00:00+00:00",
+      "message": "🎉 Answer: the Box Jellyfish! It has clusters of eyes that can detect light and possibly shapes despite lacking a brain.",
       "platform": "Facebook",
       "status": "pending"
     }
