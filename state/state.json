@@ -8402,6 +8402,80 @@
       "reason": "slot missed by 524 min (tolerance 360)",
       "publish_at": "2026-12-01T19:00:00-05:00",
       "at": "2026-12-02T08:44:39+00:00"
+    },
+    "FB-TXT-0911": {
+      "platform": "Facebook",
+      "remote_id": "122132790441282988",
+      "status": "scheduled",
+      "at": "2026-12-03T11:13:19+00:00",
+      "publish_at": "2026-12-09T08:00:00-05:00"
+    },
+    "FB-TXT-0912": {
+      "platform": "Facebook",
+      "remote_id": "122132790489282988",
+      "status": "scheduled",
+      "at": "2026-12-03T11:13:21+00:00",
+      "publish_at": "2026-12-09T12:00:00-05:00"
+    },
+    "FB-TXT-0913": {
+      "platform": "Facebook",
+      "remote_id": "122132790537282988",
+      "status": "scheduled",
+      "at": "2026-12-03T11:13:22+00:00",
+      "publish_at": "2026-12-09T16:00:00-05:00"
+    },
+    "FB-IMG-0915": {
+      "platform": "Facebook",
+      "remote_id": "122132790585282988",
+      "status": "scheduled",
+      "at": "2026-12-03T11:13:24+00:00",
+      "publish_at": "2026-12-09T18:00:00-05:00"
+    },
+    "FB-RL-0131": {
+      "platform": "Facebook",
+      "remote_id": "1469945945351739",
+      "status": "scheduled",
+      "at": "2026-12-03T11:14:55+00:00",
+      "publish_at": "2026-12-09T19:00:00-05:00"
+    },
+    "FB-TXT-0914": {
+      "platform": "Facebook",
+      "remote_id": "122132790921282988",
+      "status": "scheduled",
+      "at": "2026-12-03T11:14:57+00:00",
+      "publish_at": "2026-12-09T20:00:00-05:00"
+    },
+    "IG-FCT-0247": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 1334 min (tolerance 360)",
+      "publish_at": "2026-12-02T08:00:00-05:00",
+      "at": "2026-12-03T11:14:57+00:00"
+    },
+    "IG-IMG-0867": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 1154 min (tolerance 360)",
+      "publish_at": "2026-12-02T11:00:00-05:00",
+      "at": "2026-12-03T11:14:57+00:00"
+    },
+    "IG-FCT-0248": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 914 min (tolerance 360)",
+      "publish_at": "2026-12-02T15:00:00-05:00",
+      "at": "2026-12-03T11:14:57+00:00"
+    },
+    "IG-IMG-0868": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 674 min (tolerance 360)",
+      "publish_at": "2026-12-02T19:00:00-05:00",
+      "at": "2026-12-03T11:14:57+00:00"
     }
   },
   "comments": {
@@ -10831,7 +10905,8 @@
       "due_at": "2026-12-03T00:00:00+00:00",
       "message": "🎉 Answer: the Asian Elephant! It has much smaller ears than the African elephant.",
       "platform": "Facebook",
-      "status": "pending"
+      "status": "posted",
+      "remote_id": "122132132763282988_1144877301727094"
     },
     "IG-IMG-0819": {
       "due_at": "2026-11-26T01:00:00+00:00",
@@ -10915,6 +10990,12 @@
     "FB-IMG-0908": {
       "due_at": "2026-12-09T00:00:00+00:00",
       "message": "🎉 Answer: the Box Jellyfish! It has clusters of eyes that can detect light and possibly shapes despite lacking a brain.",
+      "platform": "Facebook",
+      "status": "pending"
+    },
+    "FB-IMG-0915": {
+      "due_at": "2026-12-10T00:00:00+00:00",
+      "message": "🎉 Answer: the Spotted Hyena! In this species, females are typically larger and more dominant than males.",
       "platform": "Facebook",
       "status": "pending"
     }
