@@ -8476,6 +8476,80 @@
       "reason": "slot missed by 674 min (tolerance 360)",
       "publish_at": "2026-12-02T19:00:00-05:00",
       "at": "2026-12-03T11:14:57+00:00"
+    },
+    "FB-TXT-0918": {
+      "platform": "Facebook",
+      "remote_id": "122132858943282988",
+      "status": "scheduled",
+      "at": "2026-12-04T07:42:50+00:00",
+      "publish_at": "2026-12-10T08:00:00-05:00"
+    },
+    "FB-TXT-0919": {
+      "platform": "Facebook",
+      "remote_id": "122132858991282988",
+      "status": "scheduled",
+      "at": "2026-12-04T07:42:52+00:00",
+      "publish_at": "2026-12-10T12:00:00-05:00"
+    },
+    "FB-TXT-0920": {
+      "platform": "Facebook",
+      "remote_id": "122132859039282988",
+      "status": "scheduled",
+      "at": "2026-12-04T07:42:54+00:00",
+      "publish_at": "2026-12-10T16:00:00-05:00"
+    },
+    "FB-IMG-0922": {
+      "platform": "Facebook",
+      "remote_id": "122132859093282988",
+      "status": "scheduled",
+      "at": "2026-12-04T07:42:55+00:00",
+      "publish_at": "2026-12-10T18:00:00-05:00"
+    },
+    "FB-RL-0132": {
+      "platform": "Facebook",
+      "remote_id": "1731518308313480",
+      "status": "scheduled",
+      "at": "2026-12-04T07:44:17+00:00",
+      "publish_at": "2026-12-10T19:00:00-05:00"
+    },
+    "FB-TXT-0921": {
+      "platform": "Facebook",
+      "remote_id": "122132859525282988",
+      "status": "scheduled",
+      "at": "2026-12-04T07:44:19+00:00",
+      "publish_at": "2026-12-10T20:00:00-05:00"
+    },
+    "IG-FCT-0249": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 1124 min (tolerance 360)",
+      "publish_at": "2026-12-03T08:00:00-05:00",
+      "at": "2026-12-04T07:44:20+00:00"
+    },
+    "IG-IMG-0874": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 944 min (tolerance 360)",
+      "publish_at": "2026-12-03T11:00:00-05:00",
+      "at": "2026-12-04T07:44:20+00:00"
+    },
+    "IG-FCT-0250": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 704 min (tolerance 360)",
+      "publish_at": "2026-12-03T15:00:00-05:00",
+      "at": "2026-12-04T07:44:20+00:00"
+    },
+    "IG-IMG-0875": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 464 min (tolerance 360)",
+      "publish_at": "2026-12-03T19:00:00-05:00",
+      "at": "2026-12-04T07:44:20+00:00"
     }
   },
   "comments": {
@@ -10919,7 +10993,8 @@
       "due_at": "2026-12-04T00:00:00+00:00",
       "message": "🎉 Answer: the Olive Baboon! It has cheek pouches to store food while foraging.",
       "platform": "Facebook",
-      "status": "pending"
+      "status": "posted",
+      "remote_id": "122132200869282988_1032728642480510"
     },
     "IG-IMG-0832": {
       "due_at": "2026-11-27T17:00:00+00:00",
@@ -10996,6 +11071,12 @@
     "FB-IMG-0915": {
       "due_at": "2026-12-10T00:00:00+00:00",
       "message": "🎉 Answer: the Spotted Hyena! In this species, females are typically larger and more dominant than males.",
+      "platform": "Facebook",
+      "status": "pending"
+    },
+    "FB-IMG-0922": {
+      "due_at": "2026-12-11T00:00:00+00:00",
+      "message": "🎉 Answer: the Greater Flamingo! It filters food through its upside-down bent beak.",
       "platform": "Facebook",
       "status": "pending"
     }
