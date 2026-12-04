@@ -8550,6 +8550,25 @@
       "reason": "slot missed by 464 min (tolerance 360)",
       "publish_at": "2026-12-03T19:00:00-05:00",
       "at": "2026-12-04T07:44:20+00:00"
+    },
+    "FB-TXT-0925": {
+      "platform": "Facebook",
+      "remote_id": "122132906631282988",
+      "status": "scheduled",
+      "at": "2026-12-04T16:49:56+00:00",
+      "publish_at": "2026-12-11T08:00:00-05:00"
+    },
+    "IG-FCT-0251": {
+      "platform": "Instagram",
+      "remote_id": "18102949925676808",
+      "status": "posted",
+      "at": "2026-12-04T16:50:12+00:00"
+    },
+    "IG-IMG-0881": {
+      "platform": "Instagram",
+      "remote_id": "18350209774188861",
+      "status": "posted",
+      "at": "2026-12-04T16:50:25+00:00"
     }
   },
   "comments": {
@@ -11078,6 +11097,12 @@
       "due_at": "2026-12-11T00:00:00+00:00",
       "message": "🎉 Answer: the Greater Flamingo! It filters food through its upside-down bent beak.",
       "platform": "Facebook",
+      "status": "pending"
+    },
+    "IG-IMG-0881": {
+      "due_at": "2026-12-04T17:00:00+00:00",
+      "message": "🎉 Answer: the Milk Snake! In this species, the rhyme red touches yellow helps people tell it apart from a true coral snake.",
+      "platform": "Instagram",
       "status": "pending"
     }
   }
