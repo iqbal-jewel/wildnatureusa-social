@@ -8596,6 +8596,28 @@
       "remote_id": "18130321505314019",
       "status": "posted",
       "at": "2026-12-04T23:45:23+00:00"
+    },
+    "FB-RL-0133": {
+      "platform": "Facebook",
+      "remote_id": "1158613643544572",
+      "status": "scheduled",
+      "at": "2026-12-05T07:19:05+00:00",
+      "publish_at": "2026-12-11T19:00:00-05:00"
+    },
+    "FB-TXT-0928": {
+      "platform": "Facebook",
+      "remote_id": "122132951883282988",
+      "status": "scheduled",
+      "at": "2026-12-05T07:19:07+00:00",
+      "publish_at": "2026-12-11T20:00:00-05:00"
+    },
+    "IG-IMG-0882": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 439 min (tolerance 360)",
+      "publish_at": "2026-12-04T19:00:00-05:00",
+      "at": "2026-12-05T07:19:07+00:00"
     }
   },
   "comments": {
@@ -11053,7 +11075,8 @@
       "due_at": "2026-12-05T00:00:00+00:00",
       "message": "🎉 Answer: the Pangolin! It curls into a tight ball when threatened.",
       "platform": "Facebook",
-      "status": "pending"
+      "status": "posted",
+      "remote_id": "122132290815282988_1885709252864904"
     },
     "IG-IMG-0833": {
       "due_at": "2026-11-28T01:00:00+00:00",
