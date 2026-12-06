@@ -8666,6 +8666,28 @@
       "remote_id": "17895664410617865",
       "status": "posted",
       "at": "2026-12-05T23:08:11+00:00"
+    },
+    "FB-RL-0134": {
+      "platform": "Facebook",
+      "remote_id": "3251902678478462",
+      "status": "scheduled",
+      "at": "2026-12-06T07:05:32+00:00",
+      "publish_at": "2026-12-12T19:00:00-05:00"
+    },
+    "FB-TXT-0935": {
+      "platform": "Facebook",
+      "remote_id": "122133039183282988",
+      "status": "scheduled",
+      "at": "2026-12-06T07:05:34+00:00",
+      "publish_at": "2026-12-12T20:00:00-05:00"
+    },
+    "IG-IMG-0889": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 425 min (tolerance 360)",
+      "publish_at": "2026-12-05T19:00:00-05:00",
+      "at": "2026-12-06T07:05:34+00:00"
     }
   },
   "comments": {
@@ -11144,7 +11166,8 @@
       "due_at": "2026-12-06T00:00:00+00:00",
       "message": "🎉 Answer: the Firefly! It flashes in specific patterns that act like a species-specific code to find mates.",
       "platform": "Facebook",
-      "status": "pending"
+      "status": "posted",
+      "remote_id": "122132387481282988_1546397614147169"
     },
     "IG-IMG-0840": {
       "due_at": "2026-11-29T01:00:00+00:00",
