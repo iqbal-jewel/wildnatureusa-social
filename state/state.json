@@ -8756,6 +8756,47 @@
       "reason": "slot missed by 462 min (tolerance 360)",
       "publish_at": "2026-12-06T19:00:00-05:00",
       "at": "2026-12-07T07:42:52+00:00"
+    },
+    "FB-TXT-0946": {
+      "platform": "Facebook",
+      "remote_id": "122133193353282988",
+      "status": "scheduled",
+      "at": "2026-12-07T21:40:30+00:00",
+      "publish_at": "2026-12-14T08:00:00-05:00"
+    },
+    "FB-TXT-0947": {
+      "platform": "Facebook",
+      "remote_id": "122133193407282988",
+      "status": "scheduled",
+      "at": "2026-12-07T21:40:31+00:00",
+      "publish_at": "2026-12-14T12:00:00-05:00"
+    },
+    "FB-TXT-0948": {
+      "platform": "Facebook",
+      "remote_id": "122133193455282988",
+      "status": "scheduled",
+      "at": "2026-12-07T21:40:33+00:00",
+      "publish_at": "2026-12-14T16:00:00-05:00"
+    },
+    "IG-FCT-0257": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 520 min (tolerance 360)",
+      "publish_at": "2026-12-07T08:00:00-05:00",
+      "at": "2026-12-07T21:40:33+00:00"
+    },
+    "IG-IMG-0902": {
+      "platform": "Instagram",
+      "remote_id": "18128413961038864",
+      "status": "posted",
+      "at": "2026-12-07T21:40:45+00:00"
+    },
+    "IG-FCT-0258": {
+      "platform": "Instagram",
+      "remote_id": "17972248578207274",
+      "status": "posted",
+      "at": "2026-12-07T21:40:54+00:00"
     }
   },
   "comments": {
@@ -11327,6 +11368,13 @@
       "message": "🎉 Answer: the Bottlenose Dolphin! It gives each other unique signature whistles that work like names.",
       "platform": "Facebook",
       "status": "pending"
+    },
+    "IG-IMG-0902": {
+      "due_at": "2026-12-07T17:00:00+00:00",
+      "message": "🎉 Answer: the Poison Dart Frog! Its bright colors act as a warning sign to predators, called aposematism.",
+      "platform": "Instagram",
+      "status": "posted",
+      "remote_id": "17922067989521373"
     }
   }
 }
