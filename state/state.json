@@ -8894,6 +8894,40 @@
       "remote_id": "18144946342624892",
       "status": "posted",
       "at": "2026-12-09T05:30:04+00:00"
+    },
+    "FB-TXT-0960": {
+      "platform": "Facebook",
+      "remote_id": "122133379443282988",
+      "status": "scheduled",
+      "at": "2026-12-09T20:30:55+00:00",
+      "publish_at": "2026-12-16T08:00:00-05:00"
+    },
+    "FB-TXT-0961": {
+      "platform": "Facebook",
+      "remote_id": "122133379491282988",
+      "status": "scheduled",
+      "at": "2026-12-09T20:30:57+00:00",
+      "publish_at": "2026-12-16T12:00:00-05:00"
+    },
+    "IG-FCT-0261": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 450 min (tolerance 360)",
+      "publish_at": "2026-12-09T08:00:00-05:00",
+      "at": "2026-12-09T20:30:57+00:00"
+    },
+    "IG-IMG-0916": {
+      "platform": "Instagram",
+      "remote_id": "18583327438073065",
+      "status": "posted",
+      "at": "2026-12-09T20:31:10+00:00"
+    },
+    "IG-FCT-0262": {
+      "platform": "Instagram",
+      "remote_id": "18123841597991276",
+      "status": "posted",
+      "at": "2026-12-09T20:31:21+00:00"
     }
   },
   "comments": {
@@ -11500,6 +11534,13 @@
       "platform": "Instagram",
       "status": "posted",
       "remote_id": "18096332339198782"
+    },
+    "IG-IMG-0916": {
+      "due_at": "2026-12-09T17:00:00+00:00",
+      "message": "🎉 Answer: the Green Anole! It's sometimes called an American chameleon, though it is not a true chameleon.",
+      "platform": "Instagram",
+      "status": "posted",
+      "remote_id": "17912861205664567"
     }
   }
 }
