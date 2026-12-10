@@ -8928,6 +8928,42 @@
       "remote_id": "18123841597991276",
       "status": "posted",
       "at": "2026-12-09T20:31:21+00:00"
+    },
+    "FB-TXT-0962": {
+      "platform": "Facebook",
+      "remote_id": "122133431793282988",
+      "status": "scheduled",
+      "at": "2026-12-10T09:20:55+00:00",
+      "publish_at": "2026-12-16T16:00:00-05:00"
+    },
+    "FB-IMG-0964": {
+      "platform": "Facebook",
+      "remote_id": "122133431841282988",
+      "status": "scheduled",
+      "at": "2026-12-10T09:20:57+00:00",
+      "publish_at": "2026-12-16T18:00:00-05:00"
+    },
+    "FB-RL-0138": {
+      "platform": "Facebook",
+      "remote_id": "27419524557744845",
+      "status": "scheduled",
+      "at": "2026-12-10T09:22:35+00:00",
+      "publish_at": "2026-12-16T19:00:00-05:00"
+    },
+    "FB-TXT-0963": {
+      "platform": "Facebook",
+      "remote_id": "122133432021282988",
+      "status": "scheduled",
+      "at": "2026-12-10T09:22:37+00:00",
+      "publish_at": "2026-12-16T20:00:00-05:00"
+    },
+    "IG-IMG-0917": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 562 min (tolerance 360)",
+      "publish_at": "2026-12-09T19:00:00-05:00",
+      "at": "2026-12-10T09:22:37+00:00"
     }
   },
   "comments": {
@@ -11455,7 +11491,8 @@
       "due_at": "2026-12-10T00:00:00+00:00",
       "message": "🎉 Answer: the Spotted Hyena! In this species, females are typically larger and more dominant than males.",
       "platform": "Facebook",
-      "status": "pending"
+      "status": "posted",
+      "remote_id": "122132790585282988_1093908597002503"
     },
     "FB-IMG-0922": {
       "due_at": "2026-12-11T00:00:00+00:00",
@@ -11541,6 +11578,12 @@
       "platform": "Instagram",
       "status": "posted",
       "remote_id": "17912861205664567"
+    },
+    "FB-IMG-0964": {
+      "due_at": "2026-12-17T00:00:00+00:00",
+      "message": "🎉 Answer: the Hellbender! It breathes almost entirely through folds of loose skin along its sides.",
+      "platform": "Facebook",
+      "status": "pending"
     }
   }
 }
