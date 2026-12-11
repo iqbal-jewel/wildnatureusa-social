@@ -8964,6 +8964,78 @@
       "reason": "slot missed by 562 min (tolerance 360)",
       "publish_at": "2026-12-09T19:00:00-05:00",
       "at": "2026-12-10T09:22:37+00:00"
+    },
+    "FB-TXT-0967": {
+      "platform": "Facebook",
+      "remote_id": "122133501903282988",
+      "status": "scheduled",
+      "at": "2026-12-11T03:13:10+00:00",
+      "publish_at": "2026-12-17T08:00:00-05:00"
+    },
+    "FB-TXT-0968": {
+      "platform": "Facebook",
+      "remote_id": "122133501951282988",
+      "status": "scheduled",
+      "at": "2026-12-11T03:13:11+00:00",
+      "publish_at": "2026-12-17T12:00:00-05:00"
+    },
+    "FB-TXT-0969": {
+      "platform": "Facebook",
+      "remote_id": "122133501999282988",
+      "status": "scheduled",
+      "at": "2026-12-11T03:13:13+00:00",
+      "publish_at": "2026-12-17T16:00:00-05:00"
+    },
+    "FB-IMG-0971": {
+      "platform": "Facebook",
+      "remote_id": "122133502047282988",
+      "status": "scheduled",
+      "at": "2026-12-11T03:13:14+00:00",
+      "publish_at": "2026-12-17T18:00:00-05:00"
+    },
+    "FB-RL-0139": {
+      "platform": "Facebook",
+      "remote_id": "1935631190931173",
+      "status": "scheduled",
+      "at": "2026-12-11T03:14:44+00:00",
+      "publish_at": "2026-12-17T19:00:00-05:00"
+    },
+    "FB-TXT-0970": {
+      "platform": "Facebook",
+      "remote_id": "122133502365282988",
+      "status": "scheduled",
+      "at": "2026-12-11T03:14:46+00:00",
+      "publish_at": "2026-12-17T20:00:00-05:00"
+    },
+    "IG-FCT-0263": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 854 min (tolerance 360)",
+      "publish_at": "2026-12-10T08:00:00-05:00",
+      "at": "2026-12-11T03:14:46+00:00"
+    },
+    "IG-IMG-0923": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 674 min (tolerance 360)",
+      "publish_at": "2026-12-10T11:00:00-05:00",
+      "at": "2026-12-11T03:14:46+00:00"
+    },
+    "IG-FCT-0264": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 434 min (tolerance 360)",
+      "publish_at": "2026-12-10T15:00:00-05:00",
+      "at": "2026-12-11T03:14:46+00:00"
+    },
+    "IG-IMG-0924": {
+      "platform": "Instagram",
+      "remote_id": "18200464384395930",
+      "status": "posted",
+      "at": "2026-12-11T03:14:56+00:00"
     }
   },
   "comments": {
@@ -11498,7 +11570,8 @@
       "due_at": "2026-12-11T00:00:00+00:00",
       "message": "🎉 Answer: the Greater Flamingo! It filters food through its upside-down bent beak.",
       "platform": "Facebook",
-      "status": "pending"
+      "status": "posted",
+      "remote_id": "122132859093282988_1180638641282294"
     },
     "IG-IMG-0881": {
       "due_at": "2026-12-04T17:00:00+00:00",
@@ -11584,6 +11657,19 @@
       "message": "🎉 Answer: the Hellbender! It breathes almost entirely through folds of loose skin along its sides.",
       "platform": "Facebook",
       "status": "pending"
+    },
+    "FB-IMG-0971": {
+      "due_at": "2026-12-18T00:00:00+00:00",
+      "message": "🎉 Answer: the Swordfish! It can swim in bursts up to 60 mph.",
+      "platform": "Facebook",
+      "status": "pending"
+    },
+    "IG-IMG-0924": {
+      "due_at": "2026-12-11T01:00:00+00:00",
+      "message": "🎉 Answer: the Red-eyed Tree Frog! It spends most of the day motionless and camouflaged, hiding its bright colors.",
+      "platform": "Instagram",
+      "status": "posted",
+      "remote_id": "18029286122928610"
     }
   }
 }
