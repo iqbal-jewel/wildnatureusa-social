@@ -9106,6 +9106,78 @@
       "reason": "slot missed by 658 min (tolerance 360)",
       "publish_at": "2026-12-11T19:00:00-05:00",
       "at": "2026-12-12T10:58:02+00:00"
+    },
+    "FB-TXT-0981": {
+      "platform": "Facebook",
+      "remote_id": "122133672837282988",
+      "status": "scheduled",
+      "at": "2026-12-13T02:42:51+00:00",
+      "publish_at": "2026-12-19T08:00:00-05:00"
+    },
+    "FB-TXT-0982": {
+      "platform": "Facebook",
+      "remote_id": "122133672891282988",
+      "status": "scheduled",
+      "at": "2026-12-13T02:42:53+00:00",
+      "publish_at": "2026-12-19T12:00:00-05:00"
+    },
+    "FB-TXT-0983": {
+      "platform": "Facebook",
+      "remote_id": "122133672939282988",
+      "status": "scheduled",
+      "at": "2026-12-13T02:42:54+00:00",
+      "publish_at": "2026-12-19T16:00:00-05:00"
+    },
+    "FB-IMG-0985": {
+      "platform": "Facebook",
+      "remote_id": "122133672987282988",
+      "status": "scheduled",
+      "at": "2026-12-13T02:42:57+00:00",
+      "publish_at": "2026-12-19T18:00:00-05:00"
+    },
+    "FB-RL-0141": {
+      "platform": "Facebook",
+      "remote_id": "1544309484193909",
+      "status": "scheduled",
+      "at": "2026-12-13T02:44:01+00:00",
+      "publish_at": "2026-12-19T19:00:00-05:00"
+    },
+    "FB-TXT-0984": {
+      "platform": "Facebook",
+      "remote_id": "122133673305282988",
+      "status": "scheduled",
+      "at": "2026-12-13T02:44:03+00:00",
+      "publish_at": "2026-12-19T20:00:00-05:00"
+    },
+    "IG-FCT-0267": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 824 min (tolerance 360)",
+      "publish_at": "2026-12-12T08:00:00-05:00",
+      "at": "2026-12-13T02:44:04+00:00"
+    },
+    "IG-IMG-0937": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 644 min (tolerance 360)",
+      "publish_at": "2026-12-12T11:00:00-05:00",
+      "at": "2026-12-13T02:44:04+00:00"
+    },
+    "IG-FCT-0268": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 404 min (tolerance 360)",
+      "publish_at": "2026-12-12T15:00:00-05:00",
+      "at": "2026-12-13T02:44:04+00:00"
+    },
+    "IG-IMG-0938": {
+      "platform": "Instagram",
+      "remote_id": "17894739435620837",
+      "status": "posted",
+      "at": "2026-12-13T02:44:13+00:00"
     }
   },
   "comments": {
@@ -11668,7 +11740,8 @@
       "due_at": "2026-12-13T00:00:00+00:00",
       "message": "🎉 Answer: the Australian Frilled Lizard! It can run on its hind legs to escape danger quickly.",
       "platform": "Facebook",
-      "status": "pending"
+      "status": "posted",
+      "remote_id": "122133012657282988_1996243191363735"
     },
     "IG-IMG-0895": {
       "due_at": "2026-12-06T17:00:00+00:00",
@@ -11754,6 +11827,19 @@
       "message": "🎉 Answer: the Belted Kingfisher! It hovers in place before diving straight down into water for fish.",
       "platform": "Facebook",
       "status": "pending"
+    },
+    "FB-IMG-0985": {
+      "due_at": "2026-12-20T00:00:00+00:00",
+      "message": "🎉 Answer: the Quokka! It appears to smile due to the shape of its mouth.",
+      "platform": "Facebook",
+      "status": "pending"
+    },
+    "IG-IMG-0938": {
+      "due_at": "2026-12-13T01:00:00+00:00",
+      "message": "🎉 Answer: the Belted Kingfisher! In this species, females are more brightly colored than males, unusual among birds.",
+      "platform": "Instagram",
+      "status": "posted",
+      "remote_id": "18092632592705002"
     }
   }
 }
