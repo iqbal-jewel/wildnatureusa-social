@@ -9204,6 +9204,50 @@
       "remote_id": "17918507280474361",
       "status": "posted",
       "at": "2026-12-13T17:21:04+00:00"
+    },
+    "FB-TXT-0990": {
+      "platform": "Facebook",
+      "remote_id": "122133779823282988",
+      "status": "scheduled",
+      "at": "2026-12-14T07:38:26+00:00",
+      "publish_at": "2026-12-20T16:00:00-05:00"
+    },
+    "FB-IMG-0992": {
+      "platform": "Facebook",
+      "remote_id": "122133779877282988",
+      "status": "scheduled",
+      "at": "2026-12-14T07:38:28+00:00",
+      "publish_at": "2026-12-20T18:00:00-05:00"
+    },
+    "FB-RL-0142": {
+      "platform": "Facebook",
+      "remote_id": "1845068266776045",
+      "status": "scheduled",
+      "at": "2026-12-14T07:39:32+00:00",
+      "publish_at": "2026-12-20T19:00:00-05:00"
+    },
+    "FB-TXT-0991": {
+      "platform": "Facebook",
+      "remote_id": "122133780009282988",
+      "status": "scheduled",
+      "at": "2026-12-14T07:39:34+00:00",
+      "publish_at": "2026-12-20T20:00:00-05:00"
+    },
+    "IG-FCT-0270": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 699 min (tolerance 360)",
+      "publish_at": "2026-12-13T15:00:00-05:00",
+      "at": "2026-12-14T07:39:35+00:00"
+    },
+    "IG-IMG-0945": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 459 min (tolerance 360)",
+      "publish_at": "2026-12-13T19:00:00-05:00",
+      "at": "2026-12-14T07:39:35+00:00"
     }
   },
   "comments": {
@@ -11780,7 +11824,8 @@
       "due_at": "2026-12-14T00:00:00+00:00",
       "message": "🎉 Answer: the Bottlenose Dolphin! It gives each other unique signature whistles that work like names.",
       "platform": "Facebook",
-      "status": "pending"
+      "status": "posted",
+      "remote_id": "122133102915282988_939830679124172"
     },
     "IG-IMG-0902": {
       "due_at": "2026-12-07T17:00:00+00:00",
@@ -11873,6 +11918,12 @@
       "platform": "Instagram",
       "status": "posted",
       "remote_id": "18121973420117710"
+    },
+    "FB-IMG-0992": {
+      "due_at": "2026-12-21T00:00:00+00:00",
+      "message": "🎉 Answer: the Reindeer! It has specialized hooves that widen in summer and snow to aid travel.",
+      "platform": "Facebook",
+      "status": "pending"
     }
   }
 }
