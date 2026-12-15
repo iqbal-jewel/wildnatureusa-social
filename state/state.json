@@ -9248,6 +9248,78 @@
       "reason": "slot missed by 459 min (tolerance 360)",
       "publish_at": "2026-12-13T19:00:00-05:00",
       "at": "2026-12-14T07:39:35+00:00"
+    },
+    "FB-TXT-0995": {
+      "platform": "Facebook",
+      "remote_id": "122133862539282988",
+      "status": "scheduled",
+      "at": "2026-12-15T04:52:34+00:00",
+      "publish_at": "2026-12-21T08:00:00-05:00"
+    },
+    "FB-TXT-0996": {
+      "platform": "Facebook",
+      "remote_id": "122133862587282988",
+      "status": "scheduled",
+      "at": "2026-12-15T04:52:36+00:00",
+      "publish_at": "2026-12-21T12:00:00-05:00"
+    },
+    "FB-TXT-0997": {
+      "platform": "Facebook",
+      "remote_id": "122133862635282988",
+      "status": "scheduled",
+      "at": "2026-12-15T04:52:38+00:00",
+      "publish_at": "2026-12-21T16:00:00-05:00"
+    },
+    "FB-IMG-0999": {
+      "platform": "Facebook",
+      "remote_id": "122133862695282988",
+      "status": "scheduled",
+      "at": "2026-12-15T04:52:39+00:00",
+      "publish_at": "2026-12-21T18:00:00-05:00"
+    },
+    "FB-RL-0143": {
+      "platform": "Facebook",
+      "remote_id": "1656625359543114",
+      "status": "scheduled",
+      "at": "2026-12-15T04:54:04+00:00",
+      "publish_at": "2026-12-21T19:00:00-05:00"
+    },
+    "FB-TXT-0998": {
+      "platform": "Facebook",
+      "remote_id": "122133863007282988",
+      "status": "scheduled",
+      "at": "2026-12-15T04:54:06+00:00",
+      "publish_at": "2026-12-21T20:00:00-05:00"
+    },
+    "IG-FCT-0271": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 954 min (tolerance 360)",
+      "publish_at": "2026-12-14T08:00:00-05:00",
+      "at": "2026-12-15T04:54:06+00:00"
+    },
+    "IG-IMG-0951": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 774 min (tolerance 360)",
+      "publish_at": "2026-12-14T11:00:00-05:00",
+      "at": "2026-12-15T04:54:06+00:00"
+    },
+    "IG-FCT-0272": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 534 min (tolerance 360)",
+      "publish_at": "2026-12-14T15:00:00-05:00",
+      "at": "2026-12-15T04:54:06+00:00"
+    },
+    "IG-IMG-0952": {
+      "platform": "Instagram",
+      "remote_id": "18150952072573663",
+      "status": "posted",
+      "at": "2026-12-15T04:54:16+00:00"
     }
   },
   "comments": {
@@ -11838,7 +11910,8 @@
       "due_at": "2026-12-15T00:00:00+00:00",
       "message": "🎉 Answer: the Anglerfish! In this species, the tiny male fuses permanently to the much larger female.",
       "platform": "Facebook",
-      "status": "pending"
+      "status": "posted",
+      "remote_id": "122133226365282988_4404102996472187"
     },
     "IG-IMG-0909": {
       "due_at": "2026-12-08T17:00:00+00:00",
@@ -11924,6 +11997,19 @@
       "message": "🎉 Answer: the Reindeer! It has specialized hooves that widen in summer and snow to aid travel.",
       "platform": "Facebook",
       "status": "pending"
+    },
+    "FB-IMG-0999": {
+      "due_at": "2026-12-22T00:00:00+00:00",
+      "message": "🎉 Answer: the California Sea Lion! It's highly trainable and often used in marine shows.",
+      "platform": "Facebook",
+      "status": "pending"
+    },
+    "IG-IMG-0952": {
+      "due_at": "2026-12-15T01:00:00+00:00",
+      "message": "🎉 Answer: the Praying Mantis! In this species, females sometimes eat the male during or after mating.",
+      "platform": "Instagram",
+      "status": "posted",
+      "remote_id": "18456593782135494"
     }
   }
 }
