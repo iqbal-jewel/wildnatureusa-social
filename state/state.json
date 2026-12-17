@@ -9473,10 +9473,30 @@
       "at": "2026-12-17T16:25:10+00:00"
     },
     "IG-IMG-0972": {
-      "status": "failed",
-      "error": "ig_publish: {'message': 'Media ID is not available', 'code': 9007, 'type': 'OAuthException', 'error_subcode': 2207027, 'is_transient': False, 'error_user_msg': 'The media is not ready to be published. Please wait a moment.', 'error_user_title': 'Cannot publish', 'fbtrace_id': 'AVNPcX4CobOjoc0eYKgXGEa'}",
-      "attempts": 1,
-      "at": "2026-12-17T16:25:15+00:00"
+      "platform": "Instagram",
+      "remote_id": "17981670096183705",
+      "status": "posted",
+      "at": "2026-12-17T21:04:26+00:00"
+    },
+    "FB-TXT-1017": {
+      "platform": "Facebook",
+      "remote_id": "122134104177282988",
+      "status": "scheduled",
+      "at": "2026-12-17T21:04:16+00:00",
+      "publish_at": "2026-12-24T12:00:00-05:00"
+    },
+    "FB-TXT-1018": {
+      "platform": "Facebook",
+      "remote_id": "122134104225282988",
+      "status": "scheduled",
+      "at": "2026-12-17T21:04:17+00:00",
+      "publish_at": "2026-12-24T16:00:00-05:00"
+    },
+    "IG-FCT-0278": {
+      "platform": "Instagram",
+      "remote_id": "18107048534536447",
+      "status": "posted",
+      "at": "2026-12-17T21:04:33+00:00"
     }
   },
   "comments": {
@@ -12202,6 +12222,13 @@
       "platform": "Instagram",
       "status": "posted",
       "remote_id": "18194628595410856"
+    },
+    "IG-IMG-0972": {
+      "due_at": "2026-12-17T17:00:00+00:00",
+      "message": "🎉 Answer: the Greater Flamingo! It would actually be born grey and turn pink only after eating enough shrimp-like prey.",
+      "platform": "Instagram",
+      "status": "posted",
+      "remote_id": "18042282185654858"
     }
   }
 }
