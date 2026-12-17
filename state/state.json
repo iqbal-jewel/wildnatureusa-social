@@ -9458,6 +9458,25 @@
       "remote_id": "18480332497141876",
       "status": "posted",
       "at": "2026-12-17T02:11:29+00:00"
+    },
+    "FB-TXT-1016": {
+      "platform": "Facebook",
+      "remote_id": "122134085787282988",
+      "status": "scheduled",
+      "at": "2026-12-17T16:24:54+00:00",
+      "publish_at": "2026-12-24T08:00:00-05:00"
+    },
+    "IG-FCT-0277": {
+      "platform": "Instagram",
+      "remote_id": "18605076412069403",
+      "status": "posted",
+      "at": "2026-12-17T16:25:10+00:00"
+    },
+    "IG-IMG-0972": {
+      "status": "failed",
+      "error": "ig_publish: {'message': 'Media ID is not available', 'code': 9007, 'type': 'OAuthException', 'error_subcode': 2207027, 'is_transient': False, 'error_user_msg': 'The media is not ready to be published. Please wait a moment.', 'error_user_title': 'Cannot publish', 'fbtrace_id': 'AVNPcX4CobOjoc0eYKgXGEa'}",
+      "attempts": 1,
+      "at": "2026-12-17T16:25:15+00:00"
     }
   },
   "comments": {
