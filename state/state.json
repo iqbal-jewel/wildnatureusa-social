@@ -9570,6 +9570,26 @@
       "remote_id": "18115293530248136",
       "status": "posted",
       "at": "2026-12-18T23:30:25+00:00"
+    },
+    "FB-RL-0147": {
+      "platform": "Facebook",
+      "remote_id": "1476450468027070",
+      "status": "scheduled",
+      "at": "2026-12-19T04:51:42+00:00",
+      "publish_at": "2026-12-25T19:00:00-05:00"
+    },
+    "FB-TXT-1026": {
+      "platform": "Facebook",
+      "remote_id": "122134214739282988",
+      "status": "scheduled",
+      "at": "2026-12-19T04:51:43+00:00",
+      "publish_at": "2026-12-25T20:00:00-05:00"
+    },
+    "IG-IMG-0980": {
+      "platform": "Instagram",
+      "remote_id": "17997266430118194",
+      "status": "posted",
+      "at": "2026-12-19T04:51:53+00:00"
     }
   },
   "comments": {
@@ -12223,7 +12243,8 @@
       "due_at": "2026-12-19T00:00:00+00:00",
       "message": "🎉 Answer: the Belted Kingfisher! It hovers in place before diving straight down into water for fish.",
       "platform": "Facebook",
-      "status": "pending"
+      "status": "posted",
+      "remote_id": "122133616785282988_1192634156610936"
     },
     "FB-IMG-0985": {
       "due_at": "2026-12-20T00:00:00+00:00",
@@ -12329,6 +12350,13 @@
       "message": "🎉 Answer: the Common Basilisk! It slaps its long hind feet against water fast enough to stay afloat.",
       "platform": "Facebook",
       "status": "pending"
+    },
+    "IG-IMG-0980": {
+      "due_at": "2026-12-19T01:00:00+00:00",
+      "message": "🎉 Answer: the Wombat! It can outrun a human over short distances despite its stubby legs.",
+      "platform": "Instagram",
+      "status": "posted",
+      "remote_id": "18141119581731215"
     }
   }
 }
