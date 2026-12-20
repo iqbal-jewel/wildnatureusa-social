@@ -9629,6 +9629,33 @@
       "remote_id": "18112317992357410",
       "status": "posted",
       "at": "2026-12-19T22:54:52+00:00"
+    },
+    "FB-IMG-1034": {
+      "platform": "Facebook",
+      "remote_id": "122134294023282988",
+      "status": "scheduled",
+      "at": "2026-12-20T01:46:18+00:00",
+      "publish_at": "2026-12-26T18:00:00-05:00"
+    },
+    "FB-RL-0148": {
+      "platform": "Facebook",
+      "remote_id": "3416048235249306",
+      "status": "scheduled",
+      "at": "2026-12-20T01:47:37+00:00",
+      "publish_at": "2026-12-26T19:00:00-05:00"
+    },
+    "FB-TXT-1033": {
+      "platform": "Facebook",
+      "remote_id": "122134294191282988",
+      "status": "scheduled",
+      "at": "2026-12-20T01:47:38+00:00",
+      "publish_at": "2026-12-26T20:00:00-05:00"
+    },
+    "IG-IMG-0987": {
+      "platform": "Instagram",
+      "remote_id": "18162132640521545",
+      "status": "posted",
+      "at": "2026-12-20T01:47:48+00:00"
     }
   },
   "comments": {
@@ -12289,7 +12316,8 @@
       "due_at": "2026-12-20T00:00:00+00:00",
       "message": "🎉 Answer: the Quokka! It appears to smile due to the shape of its mouth.",
       "platform": "Facebook",
-      "status": "pending"
+      "status": "posted",
+      "remote_id": "122133672987282988_2255290328669540"
     },
     "IG-IMG-0938": {
       "due_at": "2026-12-13T01:00:00+00:00",
@@ -12403,6 +12431,19 @@
       "platform": "Instagram",
       "status": "posted",
       "remote_id": "17939906037146366"
+    },
+    "FB-IMG-1034": {
+      "due_at": "2026-12-27T00:00:00+00:00",
+      "message": "🎉 Answer: the Staghorn Coral! It gets much of its energy from photosynthetic algae living inside its tissue.",
+      "platform": "Facebook",
+      "status": "pending"
+    },
+    "IG-IMG-0987": {
+      "due_at": "2026-12-20T01:00:00+00:00",
+      "message": "🎉 Answer: the Orca! In this species, different pods have distinct dialects and hunting techniques passed down culturally.",
+      "platform": "Instagram",
+      "status": "posted",
+      "remote_id": "17907575814373960"
     }
   }
 }
