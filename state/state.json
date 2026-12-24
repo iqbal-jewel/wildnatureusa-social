@@ -9920,10 +9920,12 @@
       "publish_at": "2026-12-30T20:00:00-05:00"
     },
     "IG-IMG-1015": {
-      "status": "failed",
-      "error": "ig_publish: {'message': 'Media ID is not available', 'code': 9007, 'type': 'OAuthException', 'error_subcode': 2207027, 'is_transient': False, 'error_user_msg': 'The media is not ready to be published. Please wait a moment.', 'error_user_title': 'Cannot publish', 'fbtrace_id': 'A1DgdwhE2ks2NwbGViEsHIk'}",
-      "attempts": 1,
-      "at": "2026-12-24T01:19:13+00:00"
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 517 min (tolerance 360)",
+      "publish_at": "2026-12-23T19:00:00-05:00",
+      "at": "2026-12-24T08:37:57+00:00"
     }
   },
   "comments": {
