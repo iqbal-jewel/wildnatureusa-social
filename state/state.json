@@ -10113,10 +10113,19 @@
       "publish_at": "2027-01-02T19:00:00-05:00"
     },
     "IG-IMG-1036": {
-      "status": "failed",
-      "error": "ig_publish: {'message': 'Media ID is not available', 'code': 9007, 'type': 'OAuthException', 'error_subcode': 2207027, 'is_transient': False, 'error_user_msg': 'The media is not ready to be published. Please wait a moment.', 'error_user_title': 'Cannot publish', 'fbtrace_id': 'At7HhGZFwiu3RsFpLJDrtYr'}",
-      "attempts": 1,
-      "at": "2026-12-27T00:32:44+00:00"
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 419 min (tolerance 360)",
+      "publish_at": "2026-12-26T19:00:00-05:00",
+      "at": "2026-12-27T06:59:18+00:00"
+    },
+    "FB-TXT-1082": {
+      "platform": "Facebook",
+      "remote_id": "122134891461282988",
+      "status": "scheduled",
+      "at": "2026-12-27T06:59:17+00:00",
+      "publish_at": "2027-01-02T20:00:00-05:00"
     }
   },
   "comments": {
