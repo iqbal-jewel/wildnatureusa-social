@@ -10090,6 +10090,33 @@
       "remote_id": "18673732390046649",
       "status": "posted",
       "at": "2026-12-26T20:44:39+00:00"
+    },
+    "FB-TXT-1081": {
+      "platform": "Facebook",
+      "remote_id": "122134870173282988",
+      "status": "scheduled",
+      "at": "2026-12-27T00:31:29+00:00",
+      "publish_at": "2027-01-02T16:00:00-05:00"
+    },
+    "FB-IMG-1083": {
+      "platform": "Facebook",
+      "remote_id": "122134870221282988",
+      "status": "scheduled",
+      "at": "2026-12-27T00:31:31+00:00",
+      "publish_at": "2027-01-02T18:00:00-05:00"
+    },
+    "FB-RL-0155": {
+      "platform": "Facebook",
+      "remote_id": "1713772166865418",
+      "status": "scheduled",
+      "at": "2026-12-27T00:32:38+00:00",
+      "publish_at": "2027-01-02T19:00:00-05:00"
+    },
+    "IG-IMG-1036": {
+      "status": "failed",
+      "error": "ig_publish: {'message': 'Media ID is not available', 'code': 9007, 'type': 'OAuthException', 'error_subcode': 2207027, 'is_transient': False, 'error_user_msg': 'The media is not ready to be published. Please wait a moment.', 'error_user_title': 'Cannot publish', 'fbtrace_id': 'At7HhGZFwiu3RsFpLJDrtYr'}",
+      "attempts": 1,
+      "at": "2026-12-27T00:32:44+00:00"
     }
   },
   "comments": {
@@ -12876,7 +12903,8 @@
       "due_at": "2026-12-27T00:00:00+00:00",
       "message": "🎉 Answer: the Staghorn Coral! It gets much of its energy from photosynthetic algae living inside its tissue.",
       "platform": "Facebook",
-      "status": "pending"
+      "status": "posted",
+      "remote_id": "122134294023282988_1200887909302690"
     },
     "IG-IMG-0987": {
       "due_at": "2026-12-20T01:00:00+00:00",
@@ -12997,6 +13025,12 @@
       "platform": "Instagram",
       "status": "posted",
       "remote_id": "18218708740369071"
+    },
+    "FB-IMG-1083": {
+      "due_at": "2027-01-03T00:00:00+00:00",
+      "message": "🎉 Answer: the Common Octopus! It can squeeze its entire boneless body through any gap larger than its beak.",
+      "platform": "Facebook",
+      "status": "pending"
     }
   }
 }
