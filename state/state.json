@@ -10356,6 +10356,40 @@
       "remote_id": "17974677252246665",
       "status": "posted",
       "at": "2026-12-30T20:41:12+00:00"
+    },
+    "FB-TXT-1109": {
+      "platform": "Facebook",
+      "remote_id": "122135331975282988",
+      "status": "scheduled",
+      "at": "2026-12-31T01:35:06+00:00",
+      "publish_at": "2027-01-06T16:00:00-05:00"
+    },
+    "FB-IMG-1111": {
+      "platform": "Facebook",
+      "remote_id": "122135332059282988",
+      "status": "scheduled",
+      "at": "2026-12-31T01:35:08+00:00",
+      "publish_at": "2027-01-06T18:00:00-05:00"
+    },
+    "FB-RL-0159": {
+      "platform": "Facebook",
+      "remote_id": "1250742397278114",
+      "status": "scheduled",
+      "at": "2026-12-31T01:36:09+00:00",
+      "publish_at": "2027-01-06T19:00:00-05:00"
+    },
+    "FB-TXT-1110": {
+      "platform": "Facebook",
+      "remote_id": "122135332413282988",
+      "status": "scheduled",
+      "at": "2026-12-31T01:36:12+00:00",
+      "publish_at": "2027-01-06T20:00:00-05:00"
+    },
+    "IG-IMG-1064": {
+      "platform": "Instagram",
+      "remote_id": "18136980022751074",
+      "status": "posted",
+      "at": "2026-12-31T01:36:26+00:00"
     }
   },
   "comments": {
@@ -13219,7 +13253,8 @@
       "due_at": "2026-12-31T00:00:00+00:00",
       "message": "🎉 Answer: the Common Raven! It can solve multi-step puzzles and plan for future events.",
       "platform": "Facebook",
-      "status": "pending"
+      "status": "posted",
+      "remote_id": "122134618185282988_1495990181958801"
     },
     "IG-IMG-1021": {
       "due_at": "2026-12-24T17:00:00+00:00",
@@ -13340,6 +13375,19 @@
       "platform": "Instagram",
       "status": "posted",
       "remote_id": "17933067846442477"
+    },
+    "FB-IMG-1111": {
+      "due_at": "2027-01-07T00:00:00+00:00",
+      "message": "🎉 Answer: the Sea Otter! It uses rocks as tools to crack open shellfish.",
+      "platform": "Facebook",
+      "status": "pending"
+    },
+    "IG-IMG-1064": {
+      "due_at": "2026-12-31T01:00:00+00:00",
+      "message": "🎉 Answer: the Red-bellied Piranha! It often travels in schools mainly for its own protection from predators.",
+      "platform": "Instagram",
+      "status": "posted",
+      "remote_id": "18123278884794113"
     }
   }
 }
