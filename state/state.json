@@ -10473,6 +10473,34 @@
       "remote_id": "18081501863481135",
       "status": "posted",
       "at": "2027-01-01T15:42:51+00:00"
+    },
+    "FB-TXT-1122": {
+      "platform": "Facebook",
+      "remote_id": "122135505735282988",
+      "status": "scheduled",
+      "at": "2027-01-01T22:04:19+00:00",
+      "publish_at": "2027-01-08T12:00:00-05:00"
+    },
+    "FB-TXT-1123": {
+      "platform": "Facebook",
+      "remote_id": "122135505783282988",
+      "status": "scheduled",
+      "at": "2027-01-01T22:04:21+00:00",
+      "publish_at": "2027-01-08T16:00:00-05:00"
+    },
+    "IG-IMG-1077": {
+      "platform": "Instagram",
+      "remote_id": null,
+      "status": "skipped",
+      "reason": "slot missed by 364 min (tolerance 360)",
+      "publish_at": "2027-01-01T11:00:00-05:00",
+      "at": "2027-01-01T22:04:22+00:00"
+    },
+    "IG-FCT-0308": {
+      "platform": "Instagram",
+      "remote_id": "17958352083357258",
+      "status": "posted",
+      "at": "2027-01-01T22:04:29+00:00"
     }
   },
   "comments": {
