@@ -10460,6 +10460,19 @@
       "reason": "slot missed by 384 min (tolerance 360)",
       "publish_at": "2026-12-31T19:00:00-05:00",
       "at": "2027-01-01T06:24:18+00:00"
+    },
+    "FB-TXT-1121": {
+      "platform": "Facebook",
+      "remote_id": "122135486013282988",
+      "status": "scheduled",
+      "at": "2027-01-01T15:42:42+00:00",
+      "publish_at": "2027-01-08T08:00:00-05:00"
+    },
+    "IG-FCT-0307": {
+      "platform": "Instagram",
+      "remote_id": "18081501863481135",
+      "status": "posted",
+      "at": "2027-01-01T15:42:51+00:00"
     }
   },
   "comments": {
