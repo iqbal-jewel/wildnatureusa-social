@@ -10501,6 +10501,33 @@
       "remote_id": "17958352083357258",
       "status": "posted",
       "at": "2027-01-01T22:04:29+00:00"
+    },
+    "FB-IMG-1125": {
+      "platform": "Facebook",
+      "remote_id": "122135520447282988",
+      "status": "scheduled",
+      "at": "2027-01-02T03:15:59+00:00",
+      "publish_at": "2027-01-08T18:00:00-05:00"
+    },
+    "FB-RL-0161": {
+      "platform": "Facebook",
+      "remote_id": "3739118086247010",
+      "status": "scheduled",
+      "at": "2027-01-02T03:17:30+00:00",
+      "publish_at": "2027-01-08T19:00:00-05:00"
+    },
+    "FB-TXT-1124": {
+      "platform": "Facebook",
+      "remote_id": "122135520573282988",
+      "status": "scheduled",
+      "at": "2027-01-02T03:17:31+00:00",
+      "publish_at": "2027-01-08T20:00:00-05:00"
+    },
+    "IG-IMG-1078": {
+      "platform": "Instagram",
+      "remote_id": "18139273453785037",
+      "status": "posted",
+      "at": "2027-01-02T03:17:41+00:00"
     }
   },
   "comments": {
@@ -13399,7 +13426,8 @@
       "due_at": "2027-01-02T00:00:00+00:00",
       "message": "🎉 Answer: the Eastern Newt! In this species, the juvenile eft stage can wander on land for years before returning to water.",
       "platform": "Facebook",
-      "status": "pending"
+      "status": "posted",
+      "remote_id": "122134799907282988_1975522643417737"
     },
     "IG-IMG-1029": {
       "due_at": "2026-12-26T01:00:00+00:00",
@@ -13506,6 +13534,19 @@
       "message": "🎉 Answer: the Leatherback Sea Turtle! It can dive deeper than almost any air-breathing marine animal, over 4,000 feet.",
       "platform": "Facebook",
       "status": "pending"
+    },
+    "FB-IMG-1125": {
+      "due_at": "2027-01-09T00:00:00+00:00",
+      "message": "🎉 Answer: the Manatee! It can eat up to a tenth of its body weight in plants daily.",
+      "platform": "Facebook",
+      "status": "pending"
+    },
+    "IG-IMG-1078": {
+      "due_at": "2027-01-02T01:00:00+00:00",
+      "message": "🎉 Answer: the Purple Sea Urchin! It has a mouth on its underside with five sharp plates called Aristotle's lantern.",
+      "platform": "Instagram",
+      "status": "posted",
+      "remote_id": "18207158065340118"
     }
   }
 }
